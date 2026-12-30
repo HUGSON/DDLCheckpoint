@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net" agent="sql-checkpoint" pages="2">
+  <diagram id="relational-model-checkpoint" name="Relational Model">
+    <mxGraphModel dx="858" dy="812" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;" value="Relational Model — CUSTOMER / PRODUCT / ORDERS  (SQL)" vertex="1">
+          <mxGeometry height="30" width="600" x="125" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;rounded=0;shadow=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;html=1;" value="CUSTOMER" vertex="1">
+          <mxGeometry height="108" width="260" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cust_id" parent="customer" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;fontStyle=4;" value="PK  ID    NUMBER(3)" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cust_name" parent="customer" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;" value="NAME    VARCHAR2(50) NOT NULL" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cust_city" parent="customer" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;" value="CITY    VARCHAR2(50)" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="product" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;rounded=0;shadow=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;html=1;" value="PRODUCT" vertex="1">
+          <mxGeometry height="146" width="260" x="80" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="prod_id" parent="product" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;fontStyle=4;" value="PK  ID    NUMBER(3)" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prod_name" parent="product" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;" value="NAME    VARCHAR2(50) NOT NULL" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="prod_price" parent="product" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;" value="PRICE    NUMBER(8,2)" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="prod_category" parent="product" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=#d5e8d4;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;fontStyle=2;portConstraint=eastwest;" value="Category    VARCHAR2(20)   (added)" vertex="1">
+          <mxGeometry height="38" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;rounded=0;shadow=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;html=1;" value="ORDERS" vertex="1">
+          <mxGeometry height="146" width="280" x="560" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ord_id" parent="orders" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;fontStyle=4;" value="PK  ID    NUMBER(3)" vertex="1">
+          <mxGeometry height="26" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ord_cid" parent="orders" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;fontStyle=2;" value="FK  CUSTOMER_ID    NUMBER(3)" vertex="1">
+          <mxGeometry height="26" width="280" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ord_pid" parent="orders" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;fontStyle=2;" value="FK  PRODUCT_ID    NUMBER(3)" vertex="1">
+          <mxGeometry height="26" width="280" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="ord_qty" parent="orders" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=none;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;portConstraint=eastwest;" value="QUANTITY    NUMBER(3)" vertex="1">
+          <mxGeometry height="26" width="280" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="ord_date" parent="orders" style="shape=partialRectangle;top=0;left=0;bottom=0;right=0;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;fillColor=#d5e8d4;align=left;spacingLeft=8;overflow=hidden;pointerEvents=0;fontSize=12;fontStyle=2;portConstraint=eastwest;" value="OrderDate    DATE DEFAULT SYSDATE   (added)" vertex="1">
+          <mxGeometry height="38" width="280" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_cust" edge="1" parent="1" source="cust_id" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=12;endArrow=ERmany;startArrow=ERone;rounded=0;strokeColor=#6c8ebf;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ord_cid" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_cust_one" connectable="0" parent="rel_cust" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_cust_many" connectable="0" parent="rel_cust" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint x="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_prod" edge="1" parent="1" source="prod_id" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=12;endArrow=ERmany;startArrow=ERone;rounded=0;strokeColor=#6c8ebf;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ord_pid" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_prod_one" connectable="0" parent="rel_prod" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_prod_many" connectable="0" parent="rel_prod" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint x="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;strokeColor=#999999;fillColor=#f5f5f5;align=left;verticalAlign=top;fontSize=11;spacingLeft=8;spacingTop=6;rounded=1;whiteSpace=wrap;" value="LEGEND&#xa;— PK : Primary Key&#xa;— FK : Foreign Key — ORDERS.CUSTOMER_ID → CUSTOMER.ID , ORDERS.PRODUCT_ID → PRODUCT.ID&#xa;— Cardinality : 1 customer places N orders ; 1 product appears in N orders&#xa;— Green rows : columns added with ALTER TABLE (Category, OrderDate)" vertex="1">
+          <mxGeometry height="100" width="760" x="80" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="IBaUFsb2ZOQQnI_tkd_q" name="Page-2">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="-- =====================================================================&#xa;--  SQL CHECKPOINT — Implementation: sample data &amp; verification&#xa;--  Prerequisite: run sql_checkpoint.sql first (creates the tables&#xa;--  and applies the two ALTER TABLE statements).&#xa;-- =====================================================================&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 1) Insert customers&#xa;-- ---------------------------------------------------------------&#xa;INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (1, &#39;Alice&#39;, &#39;Kigali&#39;);&#xa;INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (2, &#39;Bob&#39;, &#39;Lagos&#39;);&#xa;INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (3, &#39;Amina&#39;, &#39;Nairobi&#39;);&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 2) Insert products&#xa;-- ---------------------------------------------------------------&#xa;INSERT INTO PRODUCT (ID, NAME, PRICE) VALUES (1, &#39;Laptop&#39;, 1200.00);&#xa;INSERT INTO PRODUCT (ID, NAME, PRICE) VALUES (2, &#39;Phone&#39;, 800.50);&#xa;&#xa;-- After the ALTER, Category exists and can be filled:&#xa;INSERT INTO PRODUCT (ID, NAME, PRICE, Category) VALUES (3, &#39;Tablet&#39;, 450.00, &#39;Electronics&#39;);&#xa;UPDATE PRODUCT SET Category = &#39;Computers&#39; WHERE ID = 1;&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 3) Insert orders — OrderDate is NOT provided: it takes the&#xa;--    default value SYSDATE defined by the ALTER TABLE statement&#xa;-- ---------------------------------------------------------------&#xa;INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (1, 1, 1, 2);&#xa;INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (2, 2, 2, 1);&#xa;INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (3, 1, 3, 1);&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 4) Integrity constraints in action (each statement below FAILS&#xa;--    on Oracle with an error — uncomment to demonstrate):&#xa;--&#xa;--    Duplicate primary key -&gt; ORA-00001&#xa;--    INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (1, &#39;Clone&#39;, &#39;Cairo&#39;);&#xa;--&#xa;--    Foreign key not found -&gt; ORA-02291 (parent key not found)&#xa;--    INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (4, 99, 1, 1);&#xa;--&#xa;--    NOT NULL violation -&gt; ORA-01400&#xa;--    INSERT INTO PRODUCT (ID, NAME, PRICE) VALUES (4, NULL, 10);&#xa;-- ---------------------------------------------------------------&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 5) Verification queries&#xa;-- ---------------------------------------------------------------&#xa;SELECT * FROM CUSTOMER;&#xa;SELECT * FROM PRODUCT;&#xa;SELECT ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY, OrderDate FROM ORDERS;&#xa;&#xa;-- Join view: who ordered what&#xa;SELECT o.ID           AS order_id,&#xa;       c.NAME         AS customer,&#xa;       p.NAME         AS product,&#xa;       o.QUANTITY,&#xa;       o.OrderDate&#xa;FROM   ORDERS o&#xa;JOIN   CUSTOMER c ON c.ID = o.CUSTOMER_ID&#xa;JOIN   PRODUCT  p ON p.ID = o.PRODUCT_ID;&#xa;&#xa;COMMIT;" link="-- =====================================================================&#xa;--  SQL CHECKPOINT — Implementation: sample data &amp; verification&#xa;--  Prerequisite: run sql_checkpoint.sql first (creates the tables&#xa;--  and applies the two ALTER TABLE statements).&#xa;-- =====================================================================&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 1) Insert customers&#xa;-- ---------------------------------------------------------------&#xa;INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (1, &#39;Alice&#39;, &#39;Kigali&#39;);&#xa;INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (2, &#39;Bob&#39;, &#39;Lagos&#39;);&#xa;INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (3, &#39;Amina&#39;, &#39;Nairobi&#39;);&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 2) Insert products&#xa;-- ---------------------------------------------------------------&#xa;INSERT INTO PRODUCT (ID, NAME, PRICE) VALUES (1, &#39;Laptop&#39;, 1200.00);&#xa;INSERT INTO PRODUCT (ID, NAME, PRICE) VALUES (2, &#39;Phone&#39;, 800.50);&#xa;&#xa;-- After the ALTER, Category exists and can be filled:&#xa;INSERT INTO PRODUCT (ID, NAME, PRICE, Category) VALUES (3, &#39;Tablet&#39;, 450.00, &#39;Electronics&#39;);&#xa;UPDATE PRODUCT SET Category = &#39;Computers&#39; WHERE ID = 1;&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 3) Insert orders — OrderDate is NOT provided: it takes the&#xa;--    default value SYSDATE defined by the ALTER TABLE statement&#xa;-- ---------------------------------------------------------------&#xa;INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (1, 1, 1, 2);&#xa;INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (2, 2, 2, 1);&#xa;INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (3, 1, 3, 1);&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 4) Integrity constraints in action (each statement below FAILS&#xa;--    on Oracle with an error — uncomment to demonstrate):&#xa;--&#xa;--    Duplicate primary key -&gt; ORA-00001&#xa;--    INSERT INTO CUSTOMER (ID, NAME, CITY) VALUES (1, &#39;Clone&#39;, &#39;Cairo&#39;);&#xa;--&#xa;--    Foreign key not found -&gt; ORA-02291 (parent key not found)&#xa;--    INSERT INTO ORDERS (ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY) VALUES (4, 99, 1, 1);&#xa;--&#xa;--    NOT NULL violation -&gt; ORA-01400&#xa;--    INSERT INTO PRODUCT (ID, NAME, PRICE) VALUES (4, NULL, 10);&#xa;-- ---------------------------------------------------------------&#xa;&#xa;-- ---------------------------------------------------------------&#xa;-- 5) Verification queries&#xa;-- ---------------------------------------------------------------&#xa;SELECT * FROM CUSTOMER;&#xa;SELECT * FROM PRODUCT;&#xa;SELECT ID, CUSTOMER_ID, PRODUCT_ID, QUANTITY, OrderDate FROM ORDERS;&#xa;&#xa;-- Join view: who ordered what&#xa;SELECT o.ID           AS order_id,&#xa;       c.NAME         AS customer,&#xa;       p.NAME         AS product,&#xa;       o.QUANTITY,&#xa;       o.OrderDate&#xa;FROM   ORDERS o&#xa;JOIN   CUSTOMER c ON c.ID = o.CUSTOMER_ID&#xa;JOIN   PRODUCT  p ON p.ID = o.PRODUCT_ID;&#xa;&#xa;COMMIT;" id="w1V5F9HgteRwAIfn1fsc-3">
+          <mxCell parent="1" style="text;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" vertex="1">
+            <mxGeometry height="1120" width="560" x="80" y="270" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
